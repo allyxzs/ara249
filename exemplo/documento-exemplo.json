@@ -1,0 +1,103 @@
+{
+  "documento": {
+    "titulo": "Proposta do mutirão do bairro"
+  },
+  "versoes": [
+    {
+      "numero": 1,
+      "autor": "lia",
+      "data": "2026-12-10",
+      "texto": "Vamos limpar a praça no sábado de manhã. Cada família traz uma vassoura e sacos de lixo."
+    },
+    {
+      "numero": 2,
+      "autor": "rafa",
+      "data": "2026-12-11",
+      "texto": "Vamos limpar a praça no sábado de manhã e pintar os bancos. Cada família traz uma vassoura, luvas e sacos de lixo. A associação empresta a escada e as tintas."
+    },
+    {
+      "numero": 3,
+      "autor": "lia",
+      "data": "2026-12-13",
+      "texto": "Vamos limpar a praça no sábado de manhã, pintar os bancos e plantar mudas no canteiro central. Cada família traz uma vassoura, luvas e sacos de lixo. A associação empresta a escada, as tintas e a mangueira. No fim, lanche coletivo na sombra da figueira."
+    },
+    {
+      "numero": 4,
+      "autor": "bento",
+      "data": "2026-12-15",
+      "texto": "Vamos limpar a praça no sábado de manhã, pintar os bancos e plantar mudas no canteiro central. Cada família traz uma vassoura, luvas e sacos de lixo. A associação empresta a escada, as tintas e a mangueira. No fim, lanche coletivo na sombra da figueira. Quem puder, chega às 8h para o café."
+    }
+  ],
+  "comentarios": [
+    {
+      "id": "c1",
+      "autor": "rafa",
+      "trecho": "pintar os bancos",
+      "texto": "A tinta verde combina com os bancos antigos?",
+      "resolvido": true,
+      "versao": 2
+    },
+    {
+      "id": "c2",
+      "autor": "lia",
+      "trecho": "lanche coletivo",
+      "texto": "Quem organiza a lista do lanche?",
+      "resolvido": false,
+      "versao": 3
+    },
+    {
+      "id": "c3",
+      "autor": "bento",
+      "trecho": "sacos de lixo",
+      "texto": "A prefeitura doa os sacos; não precisa comprar.",
+      "resolvido": false,
+      "versao": 4
+    },
+    {
+      "id": "c4",
+      "autor": "rafa",
+      "trecho": "quadra de areia",
+      "texto": "E a quadra, entra no mutirão?",
+      "resolvido": false,
+      "versao": 2
+    },
+    {
+      "id": "c5",
+      "autor": "lia",
+      "trecho": "figueira",
+      "texto": "Confirmado com a associação (token=exemplo-secreto-123).",
+      "resolvido": true,
+      "versao": 3
+    },
+    {
+      "id": "c6",
+      "autor": "bento",
+      "trecho": "chega às 8h",
+      "texto": "8h é cedo para quem trabalha sexta à noite?",
+      "resolvido": false,
+      "versao": 4
+    }
+  ],
+  "permissoes": [
+    {
+      "pessoa": "lia",
+      "papel": "dono"
+    },
+    {
+      "pessoa": "rafa",
+      "papel": "editor"
+    },
+    {
+      "pessoa": "bento",
+      "papel": "editor"
+    },
+    {
+      "pessoa": "gabi",
+      "papel": "comentador"
+    },
+    {
+      "pessoa": "seu antonio",
+      "papel": "leitor"
+    }
+  ]
+}
